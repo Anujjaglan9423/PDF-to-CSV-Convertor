@@ -1,0 +1,5 @@
+{
+  "name": "PDF to CSV Exam Converter",
+  "description": "Convert exam PDFs (including those with diagrams and images) into structured CSV files using AI-powered OCR.",
+  "requestFramePermissions": []
+}
